@@ -1,0 +1,16 @@
+[kdeglobals][General]
+ColorScheme=Ayo
+
+[kdeglobals][KDE]
+widgetStyle=Breeze
+
+[plasmarc][Theme]
+name=ayo
+
+[kwinrc][org.kde.kdecoration2]
+library=org.kde.kwin.aurorae
+theme=__aurorae__svg__ayo
+
+[ksplashrc][KSplash]
+Engine=KSplashQML
+Theme=org.ayo.desktop

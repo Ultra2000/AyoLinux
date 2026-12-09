@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="301" height="41" viewBox="0 0 301 41">
+<g id="topleft" transform="translate(0,0)"><rect width="21" height="21" fill="#000000" fill-opacity="0"/><path d="M0,21 V16 A16,16 0 0 1 16,0 H21 V21 Z" fill="#22223A"/><path d="M3,21 V16 A13,13 0 0 1 16,3 H21 V21 Z" fill="#FFFFFF"/></g>
+<g id="top" transform="translate(31,0)"><rect width="8" height="21" fill="#000000" fill-opacity="0"/><path d="M0,0 h8 v3 h-8 Z" fill="#22223A"/><path d="M0,3 h8 v18 h-8 Z" fill="#FFFFFF"/></g>
+<g id="topright" transform="translate(49,0)"><rect width="21" height="21" fill="#000000" fill-opacity="0"/><path d="M0,5 H5 A16,16 0 0 1 21,21 V21 H0 Z" fill="#22223A"/><path d="M0,0 H0 A16,16 0 0 1 16,16 V21 H0 Z" fill="#22223A"/><path d="M0,3 H0 A13,13 0 0 1 13,16 V21 H0 Z" fill="#FFFFFF"/></g>
+<g id="left" transform="translate(80,0)"><rect width="21" height="8" fill="#000000" fill-opacity="0"/><path d="M0,0 h3 v8 h-3 Z" fill="#22223A"/><path d="M3,0 h18 v8 h-18 Z" fill="#FFFFFF"/></g>
+<g id="center" transform="translate(111,0)"><rect width="8" height="8" fill="#000000" fill-opacity="0"/><path d="M0,0 h8 v8 h-8 Z" fill="#FFFFFF"/></g>
+<g id="right" transform="translate(129,0)"><rect width="21" height="8" fill="#000000" fill-opacity="0"/><path d="M0,0 h13 v8 h-13 Z" fill="#FFFFFF"/><path d="M13,0 h8 v8 h-8 Z" fill="#22223A"/></g>
+<g id="bottomleft" transform="translate(160,0)"><rect width="21" height="21" fill="#000000" fill-opacity="0"/><path d="M5,0 H21 V21 H21 A16,16 0 0 1 5,5 Z" fill="#22223A"/><path d="M0,0 H21 V16 H16 A16,16 0 0 1 0,0 Z" fill="#22223A"/><path d="M3,0 H21 V13 H16 A13,13 0 0 1 3,0 Z" fill="#FFFFFF"/></g>
+<g id="bottom" transform="translate(191,0)"><rect width="8" height="21" fill="#000000" fill-opacity="0"/><path d="M0,0 h8 v13 h-8 Z" fill="#FFFFFF"/><path d="M0,13 h8 v8 h-8 Z" fill="#22223A"/></g>
+<g id="bottomright" transform="translate(209,0)"><rect width="21" height="21" fill="#000000" fill-opacity="0"/><path d="M0,0 H21 V5 A16,16 0 0 1 5,21 H0 Z" fill="#22223A"/><path d="M0,0 H16 V0 A16,16 0 0 1 0,16 H0 Z" fill="#22223A"/><path d="M0,0 H13 V0 A13,13 0 0 1 0,13 H0 Z" fill="#FFFFFF"/></g>
+<rect id="hint-top-margin" x="240" y="0" width="1" height="7" fill="none"/>
+<rect id="hint-left-margin" x="251" y="0" width="7" height="1" fill="none"/>
+<rect id="hint-right-margin" x="268" y="0" width="12" height="1" fill="none"/>
+<rect id="hint-bottom-margin" x="290" y="0" width="1" height="12" fill="none"/>
+</svg>

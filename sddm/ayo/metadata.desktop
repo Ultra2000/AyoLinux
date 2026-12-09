@@ -1,0 +1,13 @@
+[SddmGreeterTheme]
+Name=Ayo
+Description=Écran de connexion Ayo : papier, encre et relief
+Author=Fréjus Bouraima
+Type=sddm-theme
+Version=1.0
+License=GPL-2.0-or-later
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=ayo
+Theme-API=2.0
+QtVersion=6

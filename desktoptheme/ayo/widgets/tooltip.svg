@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="262" height="34" viewBox="0 0 262 34">
+<g id="topleft" transform="translate(0,0)"><rect width="14" height="14" fill="#000000" fill-opacity="0"/><path d="M0,14 V10 A10,10 0 0 1 10,0 H14 V14 Z" fill="#22223A"/><path d="M3,14 V10 A7,7 0 0 1 10,3 H14 V14 Z" fill="#FFE58F"/></g>
+<g id="top" transform="translate(24,0)"><rect width="8" height="14" fill="#000000" fill-opacity="0"/><path d="M0,0 h8 v3 h-8 Z" fill="#22223A"/><path d="M0,3 h8 v11 h-8 Z" fill="#FFE58F"/></g>
+<g id="topright" transform="translate(42,0)"><rect width="14" height="14" fill="#000000" fill-opacity="0"/><path d="M0,4 H4 A10,10 0 0 1 14,14 V14 H0 Z" fill="#22223A"/><path d="M0,0 H0 A10,10 0 0 1 10,10 V14 H0 Z" fill="#22223A"/><path d="M0,3 H0 A7,7 0 0 1 7,10 V14 H0 Z" fill="#FFE58F"/></g>
+<g id="left" transform="translate(66,0)"><rect width="14" height="8" fill="#000000" fill-opacity="0"/><path d="M0,0 h3 v8 h-3 Z" fill="#22223A"/><path d="M3,0 h11 v8 h-11 Z" fill="#FFE58F"/></g>
+<g id="center" transform="translate(90,0)"><rect width="8" height="8" fill="#000000" fill-opacity="0"/><path d="M0,0 h8 v8 h-8 Z" fill="#FFE58F"/></g>
+<g id="right" transform="translate(108,0)"><rect width="14" height="8" fill="#000000" fill-opacity="0"/><path d="M0,0 h7 v8 h-7 Z" fill="#FFE58F"/><path d="M7,0 h7 v8 h-7 Z" fill="#22223A"/></g>
+<g id="bottomleft" transform="translate(132,0)"><rect width="14" height="14" fill="#000000" fill-opacity="0"/><path d="M4,0 H14 V14 H14 A10,10 0 0 1 4,4 Z" fill="#22223A"/><path d="M0,0 H14 V10 H10 A10,10 0 0 1 0,0 Z" fill="#22223A"/><path d="M3,0 H14 V7 H10 A7,7 0 0 1 3,0 Z" fill="#FFE58F"/></g>
+<g id="bottom" transform="translate(156,0)"><rect width="8" height="14" fill="#000000" fill-opacity="0"/><path d="M0,0 h8 v7 h-8 Z" fill="#FFE58F"/><path d="M0,7 h8 v7 h-8 Z" fill="#22223A"/></g>
+<g id="bottomright" transform="translate(174,0)"><rect width="14" height="14" fill="#000000" fill-opacity="0"/><path d="M0,0 H14 V4 A10,10 0 0 1 4,14 H0 Z" fill="#22223A"/><path d="M0,0 H10 V0 A10,10 0 0 1 0,10 H0 Z" fill="#22223A"/><path d="M0,0 H7 V0 A7,7 0 0 1 0,7 H0 Z" fill="#FFE58F"/></g>
+<rect id="hint-top-margin" x="198" y="0" width="1" height="9" fill="none"/>
+<rect id="hint-left-margin" x="209" y="0" width="9" height="1" fill="none"/>
+<rect id="hint-right-margin" x="228" y="0" width="13" height="1" fill="none"/>
+<rect id="hint-bottom-margin" x="251" y="0" width="1" height="13" fill="none"/>
+</svg>

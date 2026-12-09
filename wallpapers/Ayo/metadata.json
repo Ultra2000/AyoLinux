@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Fréjus Bouraima",
+                "Email": ""
+            }
+        ],
+        "Id": "Ayo",
+        "License": "CC-BY-SA-4.0",
+        "Name": "Ayo"
+    }
+}

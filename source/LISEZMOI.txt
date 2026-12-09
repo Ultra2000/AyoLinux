@@ -1,0 +1,6 @@
+Sources du thème Ayo.
+1. Télécharge les polices Kalam, Nunito et Caveat (github.com/google/fonts, dossier ofl/) dans /tmp/fonts
+   et crée les graisses fixes dans /tmp/fonts-static avec fontTools varLib.instancer (voir build.py).
+2. python3 build.py   -> génère out/ayo-kde-theme
+3. python3 check.py   -> rastérise le fond d'écran, vérifie les SVG/QML et crée les aperçus (PySide6)
+Les réglages principaux (couleurs, épaisseur du trait, décalage de l'ombre, rayons) sont en haut de build.py.

@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Fréjus Bouraima",
+                "Email": ""
+            }
+        ],
+        "Category": "",
+        "Description": "Ayo : papier, encre et objets en relief. Style sketchnote 3D.",
+        "Id": "org.ayo.desktop",
+        "License": "GPL-2.0-or-later",
+        "Name": "Ayo",
+        "Version": "1.0",
+        "Website": ""
+    },
+    "X-Plasma-APIVersion": "2"
+}

@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Fréjus Bouraima",
+                "Email": ""
+            }
+        ],
+        "Category": "",
+        "Description": "Papier, encre et ombres pleines : le style sketchnote 3D d'Ayo.",
+        "EnabledByDefault": true,
+        "Id": "ayo",
+        "License": "GPL-2.0-or-later",
+        "Name": "Ayo",
+        "Version": "1.0",
+        "Website": ""
+    },
+    "X-Plasma-API": "5.0"
+}
