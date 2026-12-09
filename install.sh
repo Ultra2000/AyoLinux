@@ -88,7 +88,21 @@ if ask "Utiliser les polices Ayo (Nunito pour l'interface, Kalam pour les titres
 fi
 echo
 
-# Kvantum (optionnel) : boutons, champs, onglets et menus Ayo dans les applis
+echo "La disposition Ayo remplace TES PANNEAUX ACTUELS par une barre en haut et un dock flottant."
+if ask "Appliquer la disposition Ayo ?"; then
+    if need plasma-apply-lookandfeel; then
+        plasma-apply-lookandfeel --apply org.ayo.desktop --resetLayout
+        need plasma-apply-wallpaperimage && \
+            plasma-apply-wallpaperimage "$DATA/wallpapers/Ayo/contents/images/3840x2160.png" || true
+    else
+        echo "plasma-apply-lookandfeel introuvable : va dans Configuration du système > Thème global > Ayo."
+    fi
+fi
+
+echo
+
+# Kvantum (optionnel, en dernier : appliquer le thème global remet le style
+# des applis par défaut) : boutons, champs, onglets et menus Ayo dans les applis
 KVANTUM_OK=false
 for d in /usr/lib/qt6/plugins/styles /usr/lib64/qt6/plugins/styles /usr/lib/*/qt6/plugins/styles; do
     ls "$d"/libkvantum* >/dev/null 2>&1 && KVANTUM_OK=true
@@ -109,17 +123,5 @@ else
 fi
 echo
 
-echo "La disposition Ayo remplace TES PANNEAUX ACTUELS par une barre en haut et un dock flottant."
-if ask "Appliquer la disposition Ayo ?"; then
-    if need plasma-apply-lookandfeel; then
-        plasma-apply-lookandfeel --apply org.ayo.desktop --resetLayout
-        need plasma-apply-wallpaperimage && \
-            plasma-apply-wallpaperimage "$DATA/wallpapers/Ayo/contents/images/3840x2160.png" || true
-    else
-        echo "plasma-apply-lookandfeel introuvable : va dans Configuration du système > Thème global > Ayo."
-    fi
-fi
-
-echo
 echo "Terminé. Pour l'écran de connexion : sudo ./install-sddm.sh"
 echo "Pour revenir en arrière : ./uninstall.sh"

@@ -30,8 +30,8 @@ Il te demande ensuite séparément :
 
 1. d'appliquer le style (couleurs, thème Plasma, fenêtres, fond d'écran) ;
 2. d'utiliser les polices Ayo ;
-3. d'habiller l'intérieur des applis avec Kvantum, s'il est installé (paquet `qt6-style-kvantum` ou `kvantum`) ;
-4. d'appliquer la disposition Ayo. **Celle-ci remplace tes panneaux actuels.**
+3. d'appliquer la disposition Ayo. **Celle-ci remplace tes panneaux actuels.**
+4. d'habiller l'intérieur des applis avec Kvantum, s'il est installé (paquet `qt6-style-kvantum` ou `kvantum`).
 
 Tu peux aussi tout choisir à la main dans *Configuration du système* : Couleurs, Thème Plasma, Décorations de fenêtres, Thème global.
 

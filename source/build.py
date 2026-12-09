@@ -789,9 +789,6 @@ def build_lookandfeel():
     write(f"{base}/contents/defaults", """[kdeglobals][General]
 ColorScheme=Ayo
 
-[kdeglobals][KDE]
-widgetStyle=Breeze
-
 [plasmarc][Theme]
 name=ayo
 

@@ -1,9 +1,6 @@
 [kdeglobals][General]
 ColorScheme=Ayo
 
-[kdeglobals][KDE]
-widgetStyle=Breeze
-
 [plasmarc][Theme]
 name=ayo
 
