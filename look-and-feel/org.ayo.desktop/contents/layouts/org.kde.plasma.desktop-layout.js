@@ -18,7 +18,10 @@ top.addWidget("org.kde.plasma.panelspacer");
 var clock = top.addWidget("org.kde.plasma.digitalclock");
 clock.currentConfigGroup = ["Appearance"];
 clock.writeConfig("showDate", true);
-clock.writeConfig("dateDisplayFormat", "BesideTime");
+// 1 = date à côté de l'heure (0 = adaptatif, 2 = en dessous) ; Plasma attend le numéro
+clock.writeConfig("dateDisplayFormat", 1);
+clock.writeConfig("dateFormat", "custom");
+clock.writeConfig("customDateFormat", "ddd d MMM");
 top.addWidget("org.kde.plasma.panelspacer");
 top.addWidget("org.kde.plasma.systemtray");
 
