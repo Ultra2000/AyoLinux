@@ -2,6 +2,20 @@
 
 Papier pointillé, contours à l'encre et ombres pleines décalées : chaque élément a l'air posé sur la page.
 
+## Aperçus
+
+![Bureau Ayo : barre du haut, fenêtre, réglages rapides et info-bulle](docs/bureau.png)
+
+| Écran de connexion (SDDM) | Écran de démarrage |
+|---|---|
+| ![Écran de connexion Ayo](docs/connexion.png) | ![Écran de démarrage Ayo](docs/demarrage.png) |
+
+![Style des applis (Kvantum) : boutons, champs, cases, curseurs, listes et menus](docs/applis.png)
+
+> Ces images sont des rendus des vrais fichiers du thème, assemblés hors de KDE : les morceaux SVG
+> pour le bureau et les applis, les fichiers QML pour la connexion et le démarrage. Dans Plasma,
+> les icônes, le texte des applis et quelques espacements peuvent différer légèrement.
+
 ## Contenu
 
 | Dossier | Ce que c'est | Où ça s'installe |
@@ -20,7 +34,7 @@ Papier pointillé, contours à l'encre et ombres pleines décalées : chaque él
 ## Installation
 
 ```bash
-unzip ayo-kde-theme.zip && cd ayo-kde-theme
+git clone https://github.com/Ultra2000/AyoLinux.git && cd AyoLinux
 ./install.sh            # thème pour ton utilisateur (pose des questions avant chaque changement)
 sudo ./install-sddm.sh  # écran de connexion (optionnel)
 ```
